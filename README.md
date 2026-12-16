@@ -5,7 +5,7 @@
 
 &nbsp;
 
-Desenho APIs, modelo dados e subo serviços em containers. Node.js, TypeScript e Python.
+Faço APIs, modelo os dados e subo os serviços com Docker. Node.js, TypeScript e Python.
 
 &nbsp;
 
