@@ -1,17 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="muriel — backend engineer" src="assets/hero-light.svg" width="100%">
+  <img alt="muriel — engenheiro back-end" src="assets/hero-light.svg" width="100%">
 </picture>
 
 &nbsp;
 
-I design APIs, model data and ship services in containers. Node.js, TypeScript and Python.
+Desenho APIs, modelo dados e subo serviços em containers. Node.js, TypeScript e Python.
 
 &nbsp;
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Stack — Languages: TypeScript, Node.js, Python · Data: PostgreSQL, MySQL, MongoDB, Redis · Infrastructure: Docker, Git, Linux, Bash" src="assets/stack-light.svg" width="100%">
+  <img alt="Stack — Linguagens: TypeScript, Node.js, Python · Dados: PostgreSQL, MySQL, MongoDB, Redis · Infraestrutura: Docker, Git, Linux, Bash" src="assets/stack-light.svg" width="100%">
 </picture>
 
 &nbsp;
@@ -23,11 +23,11 @@ I design APIs, model data and ship services in containers. Node.js, TypeScript a
 
 &nbsp;
 
-### Projects
+### Projetos
 
-- **[animated-profile-header](https://github.com/ghidrat/animated-profile-header)** — generates an animated SVG header for your GitHub README. No dependencies, no services.
-- **[awesome-icons](https://github.com/ghidrat/awesome-icons)** — 104 solid 24px icons with cutouts, in SVG and PNG, four colors.
-- **[clonar](https://github.com/ghidrat/clonar)** — Claude Code skill that clones a site into editable code and measures the fidelity.
+- **[animated-profile-header](https://github.com/ghidrat/animated-profile-header)** — gera um header SVG animado pro README do GitHub. Sem dependências, sem serviços.
+- **[awesome-icons](https://github.com/ghidrat/awesome-icons)** — 104 ícones sólidos de 24px com recortes, em SVG e PNG, quatro cores.
+- **[clonar](https://github.com/ghidrat/clonar)** — skill do Claude Code que clona um site em código editável e mede a fidelidade.
 
 &nbsp;
 
