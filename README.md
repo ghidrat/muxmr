@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="muxmr — backend engineer" src="assets/hero-light.svg" width="100%">
+  <img alt="muriel — backend engineer" src="assets/hero-light.svg" width="100%">
 </picture>
 
 &nbsp;
